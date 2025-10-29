@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "180163541328",
+    "project_id": "nubepagos",
+    "storage_bucket": "nubepagos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180163541328:android:209a0afcdb3e2f66ca5455",
+        "android_client_info": {
+          "package_name": "com.example.nubepagos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "180163541328-lu1gvdl5ir44trhu89ahtpklmrq6oq6f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJS3O54nLi-ZcjIpo8Uk6dk-3jEeYbGyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "180163541328-lu1gvdl5ir44trhu89ahtpklmrq6oq6f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "180163541328-hg48recbhn47csattk5h5a32kqt21j73.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nubepagos"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
