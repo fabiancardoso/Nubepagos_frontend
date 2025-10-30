@@ -4,7 +4,7 @@ import "package:http/http.dart" as http;
 
 class BaseUrl {
   String _wsBaseUrl = "ws://192.168.0.35:7000";
-  String _baseUrl = "http://nubpay.local";
+  String _baseUrl = "http://192.168.0.35:7000";
   Map<String, String> _headers = {
     'Content-Type': 'application/json; charset=UTF-8',
   };
@@ -15,11 +15,6 @@ class BaseUrl {
   }
 
   Future<http.Response> post(String endpoint, dynamic body) async {
-    // if(kIsWeb){
-    //   // final client = httpBrowser.BrowserClient();
-    //   // return await client.post(Uri.parse("$_baseUrl$endpoint"),
-    //   //  body: body, headers: _headers);
-    // }
     return await http.post(Uri.parse("$_baseUrl$endpoint"),
         body: body, headers: _headers);
   }

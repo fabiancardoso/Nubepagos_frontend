@@ -70,6 +70,9 @@ class GoogleAuthDataSourceImpl implements GoogleAuthDataSource{
     
     return userFetcher.fetch(idToken!);
       }
+      if(response.statusCode == 409){
+        googleAuthUtil.signOut();
+      }
       var body = jsonDecode(response.body);
       return UserResponse(
         failure: ServerFailure("${body["Error"]}"),

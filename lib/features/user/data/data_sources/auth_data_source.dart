@@ -70,6 +70,9 @@ class AuthDataSourceImpl implements AuthDataSource{
     
     return userFetcher.fetch(idToken!);
       }
+      if(response.statusCode == 409){
+        await authUtil.signOut();
+      }
       if(authUtil.currentUser != null) authUtil.currentUser!.delete();
       var body = jsonDecode(response.body);
       return UserResponse(

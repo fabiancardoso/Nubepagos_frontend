@@ -28,7 +28,7 @@ class _UserAvatarState extends State<UserAvatar> {
           },
           child: signInStateManager.userModel!.photoUrl != ""? CircleAvatar(
                                 backgroundImage: NetworkImage(signInStateManager.userModel!.photoUrl,
-                                 
+                                  webHtmlElementStrategy: WebHtmlElementStrategy.fallback
                                 ),
                               ): Container(
               width: 30,
